@@ -37,3 +37,5 @@
 | answer | textarea | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `userId` references `Users` id
+* `businessId` references `Business` id
