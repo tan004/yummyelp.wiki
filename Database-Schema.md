@@ -25,7 +25,7 @@
 | lng | decimal | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* ownerId reference `Users` id
+* `ownerId` reference `Users` id
 
 ## `Reviews`
 | column name | data type | details |
