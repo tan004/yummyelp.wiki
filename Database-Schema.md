@@ -4,8 +4,24 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| name  | string(50)    | not null    |
+| userName  | string(50)    | not null    |
 | email    | string(100)     | not null, unique   |
 | hashedPassword | string.binary | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## `Business`
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id         |     integer      |    not null, primary key    |
+| ownerId | integer    | not null    |
+| title | string(100)     | not null |
+| description | textarea | not null |
+| address | string(100) | not null |
+| city | string(50)| not null |
+| state | string(50) | not null |
+| zipCode | string(20)| not null|
+| lat | decimal | |
+| lng | decimal | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
