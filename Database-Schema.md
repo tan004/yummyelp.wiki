@@ -40,4 +40,4 @@
 * `userId` references `Users` id
 * `businessId` references `Business` id
 # Schema Image
-![schema img](https://imgur.com/7ToiHfx)
+![schema](https://i.imgur.com/7ToiHfx.png)
