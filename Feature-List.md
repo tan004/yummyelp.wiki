@@ -18,7 +18,7 @@
 * The authorized users can edit and delete their own reviews. 
 * All users can see reviews
 
-## Future Feature
+# Future Feature
 ## Search
 * All users can do search on the search bar.
 ## filter
