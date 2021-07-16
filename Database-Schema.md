@@ -39,3 +39,5 @@
 | updated_at | datetime | not null |
 * `userId` references `Users` id
 * `businessId` references `Business` id
+# Schema Image
+![schema img](https://imgur.com/7ToiHfx)
