@@ -30,8 +30,8 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| userId | integer    | not null, unique, foreign key  |
-| businessId | integer | not null, unique, foreign key  |
+| userId | integer    | not null, foreign key  |
+| businessId | integer | not null, foreign key  |
 | rating | integer | not null |
 | answer | textarea | not null|
 | created_at | datetime | not null |
