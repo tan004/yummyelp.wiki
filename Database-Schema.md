@@ -4,7 +4,7 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| userName  | string(50)    | not null    |
+| userName  | string(50)    | not null, unique  |
 | email    | string(100)     | not null, unique   |
 | hashedPassword | string.binary | not null |
 | created_at | datetime | not null |
@@ -23,5 +23,16 @@
 | zipCode | string(20)| not null|
 | lat | decimal | |
 | lng | decimal | |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## `Reviews`
+| column name | data type | details |
+| ------------- | ------------- |------------- |
+| id         |     integer      |    not null, primary key    |
+| userId | integer    | not null, unique  |
+| businessId | integer | not null, unique   |
+| rating | integer | not null |
+| answer | textarea | not null|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
