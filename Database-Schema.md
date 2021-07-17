@@ -14,8 +14,9 @@
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
-| ownerId | integer    | not null    |
+| ownerId | integer    | not null，foreign key  |
 | title | string(100)     | not null |
+| imgUrl | string(256)| not null |
 | description | textarea | not null |
 | address | string(100) | not null |
 | city | string(50)| not null |
