@@ -3,7 +3,7 @@
 * Unregistered users can sign up.
 * registered users can login and log out.
 * Unregistered users can use a demo log in to try the site.
-* Unauthorized users can not use certain features(such as create a business or make a review).
+* Unregistered users can not use certain features(such as create a business or make a review).
 * Logged in users are directed to home page.
 * Logged out users are directed to home page.
 
