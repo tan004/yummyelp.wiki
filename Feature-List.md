@@ -8,12 +8,14 @@
 * Logged out users are directed to home page.
 
 ## Business
+* Business pages will be listing all the information about that business(title, description, address, reviews, etc) 
 * Logged in users can create a business.
 * The authorized users can edit the business.
 * The authorized users can delete the business post.
 * All users can see the business posts.  
 
 ## Reviews
+* Reviews will be list on the business page.
 * Logged in users can create and post a review.
 * The authorized users can edit and delete their own reviews. 
 * All users can see reviews
