@@ -20,13 +20,11 @@
 * The authorized users can edit and delete their own reviews. 
 * All users can see reviews
 
-# Future Feature
+# Bonus Feature
 ## Search
 * All users can do search on the search bar.
 ## filter
 * All users can click on a category button/link to get one type of post.
-
-# Bonus Feature
 ## Bonus: AWS upload
 ## Bonus: Google Maps
 * A Map on the business page shows where the business is located.
