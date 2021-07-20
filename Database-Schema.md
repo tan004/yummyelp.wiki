@@ -40,7 +40,7 @@
 | updated_at | datetime | not null |
 * `userId` references `Users` id
 * `businessId` references `Business` id
-## `Reviews`
+## `Images`
 | column name | data type | details |
 | ------------- | ------------- |------------- |
 | id         |     integer      |    not null, primary key    |
