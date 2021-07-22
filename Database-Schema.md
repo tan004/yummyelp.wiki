@@ -36,6 +36,7 @@
 | businessId | integer | not null, foreign key  |
 | rating | integer | not null |
 | answer | textarea | not null|
+| liked | boolean | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `userId` references `Users` id
