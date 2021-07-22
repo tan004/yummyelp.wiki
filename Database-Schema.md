@@ -40,13 +40,6 @@
 | updated_at | datetime | not null |
 * `userId` references `Users` id
 * `businessId` references `Business` id
-## `Images`
-| column name | data type | details |
-| ------------- | ------------- |------------- |
-| id         |     integer      |    not null, primary key    |
-|imgUrl| string| not null|
-|businessId | integer| not null, foreign Key|
-* `businessId` references `Business` id
 
 # Schema Image
-![schema](https://i.imgur.com/1vFDaaE.png)
+![schema](https://i.imgur.com/gdmEwRd.png)
